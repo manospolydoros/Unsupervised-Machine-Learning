@@ -1,6 +1,6 @@
 # Unsupervised Machine Learning Project
 <p align="center">
-  <img src="Assets/banner.jfif" alt="Project Banner" width="100%">
+  <img src="Assets/banner.jpg" alt="Project Banner" width="100%">
 </p>
 
 ### **Unsupervised Machine learning on Card holders' segmentation**
